@@ -79,7 +79,7 @@ test_dataloader=torch.utils.data.DataLoader(test_dataset,batch_size=128,shuffle=
 
 correct=0
 total=0
-for batch_idx,(batch_img_token,batch_label) in enumerate(train_dataloader):
+for batch_idx,(batch_img_token,batch_label) in enumerate(test_dataloader):
     batch_img_token=batch_img_token.to(device)
     batch_label=batch_label.to(device)
     
@@ -90,4 +90,4 @@ for batch_idx,(batch_img_token,batch_label) in enumerate(train_dataloader):
 print(f'total: {total}, correct: {correct}, acc: {correct/total:.4f}')
 ```
 
-total: 60000, correct: 59640, acc: 0.9940
+total: 10000, correct: 9482, acc: 0.9482
